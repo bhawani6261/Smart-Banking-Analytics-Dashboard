@@ -1,0 +1,11 @@
+customer_id,full_name,gender,city,state,credit_score
+1,"Naruto Uzumaki",Male,Delhi,Delhi,812
+2,"Sakura Haruno",Female,Mumbai,Maharashtra,845
+3,"Rin Okumura",Male,Bhopal,"Madhya Pradesh",785
+4,"Aarav Sharma",Male,Jaipur,Rajasthan,790
+5,"Ananya Mishra",Female,Lucknow,"Uttar Pradesh",821
+6,"Rohan Mehta",Male,Pune,Maharashtra,755
+7,"Sneha Reddy",Female,Hyderabad,Telangana,833
+8,"Krishna Yadav",Male,Kanpur,"Uttar Pradesh",701
+9,"Ishita Kapoor",Female,Indore,"Madhya Pradesh",866
+10,"Aditya Verma",Male,Ahmedabad,Gujarat,799
